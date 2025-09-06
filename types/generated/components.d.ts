@@ -1,5 +1,16 @@
 import type { Schema, Struct } from '@strapi/strapi';
 
+export interface SectionsContent extends Struct.ComponentSchema {
+  collectionName: 'components_sections_contents';
+  info: {
+    displayName: 'Content';
+    icon: 'write';
+  };
+  attributes: {
+    content: Schema.Attribute.Blocks & Schema.Attribute.Required;
+  };
+}
+
 export interface UiButton extends Struct.ComponentSchema {
   collectionName: 'components_ui_buttons';
   info: {
@@ -30,6 +41,7 @@ export interface UiButton extends Struct.ComponentSchema {
 declare module '@strapi/strapi' {
   export module Public {
     export interface ComponentSchemas {
+      'sections.content': SectionsContent;
       'ui.button': UiButton;
     }
   }
