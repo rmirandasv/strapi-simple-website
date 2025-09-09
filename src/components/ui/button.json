@@ -67,7 +67,7 @@
       },
       "required": true,
       "enum": [
-        "home-page"
+        "home"
       ]
     },
     "page": {

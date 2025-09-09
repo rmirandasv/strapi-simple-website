@@ -1,0 +1,37 @@
+{
+  "collectionName": "components_seo_seos",
+  "info": {
+    "displayName": "SEO",
+    "icon": "globe"
+  },
+  "options": {},
+  "attributes": {
+    "metaTitle": {
+      "type": "string",
+      "required": true
+    },
+    "metaDescription": {
+      "type": "text"
+    },
+    "metaRobot": {
+      "type": "enumeration",
+      "default": "index,follow",
+      "enum": [
+        "index,follow",
+        "noindex,nofollow"
+      ]
+    },
+    "keywords": {
+      "type": "text"
+    },
+    "structuredData": {
+      "type": "json"
+    },
+    "og": {
+      "type": "component",
+      "component": "seo.open-graph",
+      "repeatable": false
+    }
+  },
+  "config": {}
+}

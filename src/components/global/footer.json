@@ -1,0 +1,42 @@
+{
+  "collectionName": "components_global_footers",
+  "info": {
+    "displayName": "Footer"
+  },
+  "options": {},
+  "attributes": {
+    "siteName": {
+      "type": "string",
+      "required": true
+    },
+    "logo": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "description": {
+      "type": "text"
+    },
+    "quickLinks": {
+      "type": "component",
+      "component": "ui.link",
+      "repeatable": true
+    },
+    "contact": {
+      "type": "component",
+      "component": "global.contact-information",
+      "repeatable": false
+    },
+    "copyright": {
+      "type": "text"
+    },
+    "legalLinks": {
+      "type": "component",
+      "component": "ui.link",
+      "repeatable": false
+    }
+  },
+  "config": {}
+}

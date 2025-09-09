@@ -1,0 +1,28 @@
+{
+  "collectionName": "components_sections_feature_card_grids",
+  "info": {
+    "displayName": "Feature Card Grid",
+    "icon": "star"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "subtitle": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "text",
+      "required": false
+    },
+    "features": {
+      "type": "component",
+      "component": "partials.feature-card",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

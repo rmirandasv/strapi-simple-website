@@ -1,0 +1,34 @@
+{
+  "collectionName": "components_seo_open_graphs",
+  "info": {
+    "displayName": "Open Graph"
+  },
+  "options": {},
+  "attributes": {
+    "ogTitle": {
+      "type": "string"
+    },
+    "ogDescription": {
+      "type": "text"
+    },
+    "ogType": {
+      "type": "enumeration",
+      "default": "website",
+      "enum": [
+        "website",
+        "article"
+      ]
+    },
+    "ogUrl": {
+      "type": "string"
+    },
+    "ogImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    }
+  },
+  "config": {}
+}

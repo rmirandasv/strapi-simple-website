@@ -1,0 +1,27 @@
+{
+  "collectionName": "components_sections_icon_card_grids",
+  "info": {
+    "displayName": "Icon Card Grid",
+    "icon": "grid"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "subtitle": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "text"
+    },
+    "cards": {
+      "type": "component",
+      "component": "partials.icon-card",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

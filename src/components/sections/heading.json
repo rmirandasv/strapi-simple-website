@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_sections_headings",
+  "info": {
+    "displayName": "Heading",
+    "icon": "italic"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "subtitle": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}
