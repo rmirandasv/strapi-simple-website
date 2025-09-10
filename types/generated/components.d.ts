@@ -23,7 +23,7 @@ export interface GlobalFooter extends Struct.ComponentSchema {
     copyright: Schema.Attribute.Text;
     description: Schema.Attribute.Text;
     legalLinks: Schema.Attribute.Component<'ui.link', false>;
-    logo: Schema.Attribute.Media<'images', true>;
+    logo: Schema.Attribute.Media<'images'>;
     quickLinks: Schema.Attribute.Component<'ui.link', true>;
     siteName: Schema.Attribute.String & Schema.Attribute.Required;
   };
@@ -139,8 +139,11 @@ export interface SectionsHero extends Struct.ComponentSchema {
   };
   attributes: {
     actions: Schema.Attribute.Component<'ui.button', true>;
+    backgroundImage: Schema.Attribute.Media<'images'> &
+      Schema.Attribute.Required;
     subtitle: Schema.Attribute.String;
     title: Schema.Attribute.String & Schema.Attribute.Required;
+    withGradient: Schema.Attribute.Boolean & Schema.Attribute.DefaultTo<true>;
   };
 }
 
@@ -154,6 +157,20 @@ export interface SectionsIconCardGrid extends Struct.ComponentSchema {
     cards: Schema.Attribute.Component<'partials.icon-card', true>;
     description: Schema.Attribute.Text;
     subtitle: Schema.Attribute.String & Schema.Attribute.Required;
+    title: Schema.Attribute.String & Schema.Attribute.Required;
+  };
+}
+
+export interface SectionsInfoBlock extends Struct.ComponentSchema {
+  collectionName: 'components_sections_info_blocks';
+  info: {
+    displayName: 'Info Block';
+  };
+  attributes: {
+    actions: Schema.Attribute.Component<'ui.button', true>;
+    content: Schema.Attribute.Blocks & Schema.Attribute.Required;
+    image: Schema.Attribute.Media<'images'> & Schema.Attribute.Required;
+    subtitle: Schema.Attribute.String;
     title: Schema.Attribute.String & Schema.Attribute.Required;
   };
 }
@@ -200,11 +217,11 @@ export interface UiButton extends Struct.ComponentSchema {
   };
   attributes: {
     endIcon: Schema.Attribute.Media<'images'>;
-    href: Schema.Attribute.String & Schema.Attribute.Required;
+    href: Schema.Attribute.String;
     label: Schema.Attribute.String & Schema.Attribute.Required;
     openInNewTab: Schema.Attribute.Boolean;
     page: Schema.Attribute.Relation<'oneToOne', 'api::page.page'>;
-    singles: Schema.Attribute.Enumeration<['home']> & Schema.Attribute.Required;
+    singles: Schema.Attribute.Enumeration<['home']>;
     size: Schema.Attribute.Enumeration<['small', 'medium', 'large']> &
       Schema.Attribute.Required &
       Schema.Attribute.DefaultTo<'medium'>;
@@ -226,7 +243,7 @@ export interface UiLink extends Struct.ComponentSchema {
   };
   attributes: {
     endIcon: Schema.Attribute.Media<'images'>;
-    href: Schema.Attribute.String & Schema.Attribute.Required;
+    href: Schema.Attribute.String;
     label: Schema.Attribute.String & Schema.Attribute.Required;
     openInNewTab: Schema.Attribute.Boolean;
     page: Schema.Attribute.Relation<'oneToOne', 'api::page.page'>;
@@ -251,6 +268,7 @@ declare module '@strapi/strapi' {
       'sections.heading': SectionsHeading;
       'sections.hero': SectionsHero;
       'sections.icon-card-grid': SectionsIconCardGrid;
+      'sections.info-block': SectionsInfoBlock;
       'seo.open-graph': SeoOpenGraph;
       'seo.seo': SeoSeo;
       'ui.button': UiButton;

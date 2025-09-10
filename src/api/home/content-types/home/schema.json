@@ -48,7 +48,8 @@
         "sections.heading",
         "sections.feature-card-grid",
         "sections.content",
-        "sections.action-card-grid"
+        "sections.action-card-grid",
+        "sections.info-block"
       ]
     },
     "seo": {

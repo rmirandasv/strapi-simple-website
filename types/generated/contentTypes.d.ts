@@ -456,6 +456,7 @@ export interface ApiHomeHome extends Struct.SingleTypeSchema {
         'sections.feature-card-grid',
         'sections.content',
         'sections.action-card-grid',
+        'sections.info-block',
       ]
     > &
       Schema.Attribute.SetPluginOptions<{

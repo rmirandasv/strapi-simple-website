@@ -30,7 +30,7 @@
           ]
         }
       },
-      "required": true
+      "required": false
     },
     "singles": {
       "type": "enumeration",

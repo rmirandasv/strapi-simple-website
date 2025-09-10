@@ -51,7 +51,7 @@
           ]
         }
       },
-      "required": true
+      "required": false
     },
     "singles": {
       "type": "enumeration",
@@ -65,7 +65,7 @@
           ]
         }
       },
-      "required": true,
+      "required": false,
       "enum": [
         "home"
       ]

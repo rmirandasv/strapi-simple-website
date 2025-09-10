@@ -17,6 +17,18 @@
       "type": "component",
       "component": "ui.button",
       "repeatable": true
+    },
+    "withGradient": {
+      "type": "boolean",
+      "default": true
+    },
+    "backgroundImage": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images"
+      ]
     }
   },
   "config": {}
