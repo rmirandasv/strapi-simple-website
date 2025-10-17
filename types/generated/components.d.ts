@@ -94,6 +94,18 @@ export interface SectionsActionCardGrid extends Struct.ComponentSchema {
   };
 }
 
+export interface SectionsContact extends Struct.ComponentSchema {
+  collectionName: 'components_sections_contacts';
+  info: {
+    displayName: 'Contact';
+    icon: 'paperPlane';
+  };
+  attributes: {
+    subtitle: Schema.Attribute.String;
+    title: Schema.Attribute.String & Schema.Attribute.Required;
+  };
+}
+
 export interface SectionsContent extends Struct.ComponentSchema {
   collectionName: 'components_sections_contents';
   info: {
@@ -263,6 +275,7 @@ declare module '@strapi/strapi' {
       'partials.feature-card': PartialsFeatureCard;
       'partials.icon-card': PartialsIconCard;
       'sections.action-card-grid': SectionsActionCardGrid;
+      'sections.contact': SectionsContact;
       'sections.content': SectionsContent;
       'sections.feature-card-grid': SectionsFeatureCardGrid;
       'sections.heading': SectionsHeading;

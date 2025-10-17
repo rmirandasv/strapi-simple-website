@@ -457,6 +457,7 @@ export interface ApiHomeHome extends Struct.SingleTypeSchema {
         'sections.content',
         'sections.action-card-grid',
         'sections.info-block',
+        'sections.contact',
       ]
     > &
       Schema.Attribute.SetPluginOptions<{
@@ -522,6 +523,8 @@ export interface ApiPagePage extends Struct.CollectionTypeSchema {
         'sections.feature-card-grid',
         'sections.content',
         'sections.action-card-grid',
+        'sections.info-block',
+        'sections.contact',
       ]
     > &
       Schema.Attribute.SetPluginOptions<{
